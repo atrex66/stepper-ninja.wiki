@@ -25,8 +25,11 @@ like this:
 loadrt stepgen-ninja ip_address="192.168.0.177:8888"
 
 addf stepgen-ninja.0.watchdog-process servo-thread
+
 addf stepgen-ninja.0.process-send servo-thread
+
 addf stepgen-ninja.0.process-recv servo-thread
+
 
 the hal driver now loading when you start linuxcnc, if you are get a watchdog error on linuxcnc start, make sure
 the W5500 or the w5100s-evb-pico is connected to the network, to troubleshooting try to ping the pico from the terminal
