@@ -1,7 +1,9 @@
 All GPIO of the pico except the W5100s/W5500 used pins are usable for input/output/stepgen/encoder/pwm
 
 Stepgen0 Step -> GP-00
+
 Stepgen0 Dir -> GP-01
+
 Stepgen1 Step -> GP-02
 Stepgen1 Dir -> GP-03
 Stepgen2 Step -> GP-04
