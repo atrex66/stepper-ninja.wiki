@@ -12,7 +12,7 @@ This guide is try to help you to build stepper-ninja from ground step by step.
 9. git clone https://github.com/atrex66/stepper-ninja
 10. cd stepper-ninja/firmware _(/w5100s-evb-pico if you use older tags before v1.0.3)_
 11. mkdir build && cd build
-12. cmake ..           _(if you using W5500 use __cmake -DWIZCHIP_TYPE=W5500 ..__)_
+12. cmake ..           _(if you using W5500 use __"cmake -DWIZCHIP_TYPE=W5500 .." for pico2 build add -DBOARD=pico2__)_
 13. make               _(this makes the .uf2 file you need to copy to the pico in this directory)_
 14. cd ~/stepper-ninja/hal-driver
 15. ./install.sh
