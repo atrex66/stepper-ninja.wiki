@@ -15,7 +15,7 @@ This guide is try to help you to build stepper-ninja from ground step by step.
 12. cmake ..           _(if you using W5500 use __"cmake -DWIZCHIP_TYPE=W5500 .." for pico2 build add -DBOARD=pico2__)_
 13. make               _(this makes the .uf2 file you need to copy to the pico in this directory)_
 14. cd ~/stepper-ninja/hal-driver
-15. ./install.sh
+15. ./install.sh (use __./rip_install__ if your linuxcnc build from source and run in place)
 
 the step 15 is installing the hal driver for linuxcnc (if your linuxcnc is run-in-place i add later a workaround)
 
